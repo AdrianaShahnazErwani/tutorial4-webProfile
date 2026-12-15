@@ -1,5 +1,5 @@
 
-        /* 1. PAGE BASE STYLING */
+     /* 1. PAGE BASE STYLING */
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -8,7 +8,7 @@
             color: #0f0f0f;
         }
 
-        /* 2. HEADER & NAVIGATION BAR */
+     /* 2. HEADER & NAVIGATION BAR */
         header {
             background-color: #70d1c4;
             color: #6e0065;
@@ -33,7 +33,7 @@
             background-color: #e0a6dc;
         }
 
-        /* 3. CONTENT SECTIONS (CARD LAYOUT) */
+    /* 3. CONTENT SECTIONS (CARD LAYOUT) */
         section {
             max-width: 800px;
             margin: 25px auto;
@@ -50,7 +50,7 @@
             padding-bottom: 8px;
         }
 
-        /* 4. RECTANGLE PROFILE IMAGE */
+     /* 4. RECTANGLE PROFILE IMAGE */
         .profile-pic {
             width: 150px;
             height: 150px;
@@ -61,7 +61,7 @@
             margin: 15px auto;
         }
 
-        /* 5. MODERN TABLE STYLING */
+     /* 5. MODERN TABLE STYLING */
         table {
             width: 100%;
             border-collapse: collapse;
@@ -83,13 +83,127 @@
             background-color: #f1f5f9;
         }
 
-        /* 6. FOOTER */
+     /* 6. FOOTER */
         footer {
             background-color: #79afa1;
             color: rgb(75, 8, 83);
             text-align: center;
             padding: 15px;
             margin-top: 40px;
+        }
+
+    /* 7. ACTIVE NAVIGATION LINK */
+        nav a.active {
+            background-color: #e0a6dc;
+            color: #49013a;
+        }
+
+    /* 8. LIST STYLING */
+         ul {
+            line-height: 1.8;
+            padding-left: 20px;
+            text-align: center;
+        }
+
+     /* 9. EXTERNAL LINK */
+        .ext-link {
+            color: #700058;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .ext-link:hover {
+            text-decoration: underline;
+        }
+
+     /* 10. RESPONSIVE DESIGN */
+            @media screen and (max-width: 600px) {
+
+        section {
+            margin: 15px;
+            padding: 15px;
+        }
+
+         table {
+            font-size: 12px;
+        }
+
+         th, td {
+            padding: 6px;
+            overflow-wrap: anywhere;
+        }
+
+         nav a {
+            display: inline-block;
+            margin: 5px;
+        }
+        }
+     /* 11. CONTACT PAGE STYLING */
+        .contact-info {
+           text-align: center;
+           line-height: 1.8;
+           margin-bottom: 20px;
+        }
+
+        .contact-info a {
+           color: #700058;
+           text-decoration: none;
+           font-weight: bold;
+        }
+
+        .contact-info a:hover {
+           text-decoration: underline;
+        }
+
+    /* CONTACT FORM CONTAINER */
+        .contact-form {
+              max-width: 500px;
+             margin: 25px auto;
+             padding: 25px;
+              background-color: #f8fffe;
+              border: 2px solid #70d1c4;
+              border-radius: 10px;
+              text-align: center;
+             box-sizing: border-box;
+        
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+           font-weight: bold;
+           color: #49013a;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+           width: 100%;
+           padding: 12px;
+           margin-bottom: 15px;
+           border: 1px solid #cbd5e1;
+           border-radius: 5px;
+           font-family: Arial, sans-serif;
+           box-sizing: border-box;
+        }
+
+        .contact-form textarea {
+           height: 120px;
+           resize: vertical;
+        }
+
+    /* SEND BUTTON */
+        .contact-form button {
+           background-color: #70d1c4;
+           color: #49013a;
+           padding: 12px 25px;
+           border: none;
+           border-radius: 5px;
+           font-weight: bold;
+           cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background-color: #e0a6dc;
         }
 
         
