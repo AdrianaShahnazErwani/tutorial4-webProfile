@@ -28,14 +28,17 @@
         Please fill in the form below to send
         a message or inquiry.
     </p>
-
-    <form class="contact-form">
+<form class="contact-form"
+      id="contactForm"
+      action="#"
+      method="post"
+      novalidate>
 
         <!-- FULL NAME -->
-        <label for="name">Full Name:</label>
+        <label for="fullname">Full Name:</label>
         <input type="text"
-               id="name"
-               name="name"
+               id="fullname"
+               name="fullname"
                placeholder="Enter your full name"
                required>
 
@@ -57,7 +60,6 @@
     
         <!-- PURPOSE OF CONTACT -->
         <label for="purpose">Purpose of Contact:</label>
-
         <select id="purpose" name="purpose">
             <option value="general">General Inquiry</option>
             <option value="feedback">Feedback</option>
@@ -67,24 +69,34 @@
 
         <!-- MESSAGE -->
         <label for="message">Message:</label>
-
         <textarea id="message"
                   name="message"
                   placeholder="Write your message here..."
                   required></textarea>
 
         <!-- BUTTONS -->
-        <div class="form-buttons">
-            <button type="submit">Send Message</button>
-            <button type="reset">Clear Form</button>
-        </div>
+       <div class="form-buttons">
+
+    <button type="submit" class="btn-submit">
+        Send Message
+    </button>
+
+    <button type="reset" class="btn-reset">
+        Clear Form
+    </button>
+
+</div>
 
     </form>
+        <div id="formMessage" role="status"></div>
 </section>
+
   <!-- 3. FOOTER -->
   <footer>
     <p>&copy; 2026 My Official Website. All Rights Reserved.</p>
   </footer>
+
+  <script src="scripts.js"></script>
 
 </body>
 </html>

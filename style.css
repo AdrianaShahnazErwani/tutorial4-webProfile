@@ -176,6 +176,7 @@
         }
 
         .contact-form input,
+        .contact-form select,
         .contact-form textarea {
            width: 100%;
            padding: 12px;
@@ -205,5 +206,33 @@
         .contact-form button:hover {
             background-color: #e0a6dc;
         }
+
+        /* 12. JAVASCRIPT FEEDBACK MESSAGES */
+
+#formMessage {
+    margin-top: 18px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* SUCCESS MESSAGE */
+
+.msg-success {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #22c55e;
+}
+
+/* ERROR MESSAGE */
+
+.msg-error {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #ef4444;
+}
 
         
